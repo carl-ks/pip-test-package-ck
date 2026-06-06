@@ -1,0 +1,23 @@
+[project]
+name = "pip-test-package-ck"
+version = "0.1.1"
+authors = [
+  { name="Carl K", email="pigeons.want_2f@icloud.com" },
+]
+description = "A small example package"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/carl-ks/pip-test-package-ck"
+
+[build-system]
+requires = ["uv_build >= 0.11.7, <0.12.0"]
+build-backend = "uv_build"
